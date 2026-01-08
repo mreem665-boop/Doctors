@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://wonderful-duckanoo-0d421e.netlify.app/sitemap.xml
